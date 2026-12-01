@@ -1,0 +1,27 @@
+# This repository is PUBLIC.
+# Real values (domains, tailnet names, IPs, keys, tokens) never go here.
+# Keep them in Apple Passwords or a private store, and use placeholders in docs.
+
+# Secrets and credentials
+*.env
+.env*
+*.pem
+*.key
+*.p12
+*.token
+*token*.txt
+id_*
+!id_*.pub.example
+.credentials.json
+auth*.json
+secrets/
+private/
+
+# Local machine overrides
+*.local.*
+local/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
